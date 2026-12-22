@@ -1,0 +1,10 @@
+/build*/
+/local/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.log
+__pycache__/
+# Dateien der Kamerahersteller gehören nicht ins Repo
+*.cti

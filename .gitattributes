@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+# Nur intern, nicht in die öffentliche Ausgabe auf GitHub (tools/publish.sh nimmt git archive)
+CLAUDE.md export-ignore
+MEMORY.md export-ignore
+docs/plan.md export-ignore
+tools/publish.sh export-ignore
