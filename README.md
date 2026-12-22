@@ -2,7 +2,7 @@
 
 Viewer für eine Kamera über GenTL-Producer (.cti), mit Qt 6 und [gentl_wrapper](https://github.com/grei88/gentl_wrapper). Ausgelegt auf große Bilder bis 150 MP.
 
-**Status:** Version 0.6.2. Kameras suchen, Producer einzeln abschalten, Livebild mit Zoom, Verschieben und Pixelwert unter der Maus, Neuverbindung nach Verbindungsverlust. Dazu der Schnellzugriff: Belichtung, Bildrate, Gain, Trigger mit Softwaretrigger, Pixelformat und der Bildausschnitt, auch grafisch. Alle übrigen Features stehen in einem Baum mit Suche. Dazu Histogramm, Profile, Kontrast und Falschfarben. Speichern von Einzelbildern, Aufzeichnen als Sequenz, TIFF-Serie oder Video, Abspielen und Exportieren von Sequenzen. Oberfläche und Meldungen sind englisch.
+**Status:** Version 0.6.3. Kameras suchen, Producer einzeln abschalten, Livebild mit Zoom, Verschieben und Pixelwert unter der Maus, Neuverbindung nach Verbindungsverlust. Dazu der Schnellzugriff: Belichtung, Bildrate, Gain, Trigger mit Softwaretrigger, Pixelformat und der Bildausschnitt, auch grafisch. Alle übrigen Features stehen in einem Baum mit Suche. Dazu Histogramm, Profile, Kontrast und Falschfarben. Speichern von Einzelbildern, Aufzeichnen als Sequenz, TIFF-Serie oder Video, Abspielen und Exportieren von Sequenzen. Oberfläche und Meldungen sind englisch.
 
 ## Bauen
 

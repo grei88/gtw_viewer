@@ -3,14 +3,14 @@ cmake_minimum_required(VERSION 3.21)
 # Wie Qt mit MSVC: dynamische Laufzeit (/MD), gilt auch für gentl_wrapper als Teilprojekt.
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>DLL")
 
-project(gtw_viewer VERSION 0.6.2 LANGUAGES C CXX)
+project(gtw_viewer VERSION 0.6.3 LANGUAGES C CXX)
 
 if(NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
   message(FATAL_ERROR "nur 64 Bit")
 endif()
 
 # gentl_wrapper aus dem Nachbarordner. Fehlt er, lädt CMake den Stand GTW_TAG von GitHub.
-set(GTW_TAG v1.8.1)
+set(GTW_TAG v1.8.2)
 set(GTW_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../gentl_wrapper" CACHE PATH "Quelltext von gentl_wrapper")
 if(EXISTS ${GTW_SOURCE_DIR}/CMakeLists.txt)
   add_subdirectory(${GTW_SOURCE_DIR} gentl_wrapper)
